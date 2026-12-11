@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ce que Kilbot fait des données Google de son utilisateur.">
+<meta name="robots" content="noindex">
+<title>Règles de confidentialité de Kilbot</title>
+<style>
+:root { color-scheme: light dark; --fond: #fbfaf8; --texte: #22252a; --doux: #5c6370; --trait: #dedbd5; --lien: #1f5fa8; }
+@media (prefers-color-scheme: dark) { :root { --fond: #16181c; --texte: #e8e6e1; --doux: #a2a8b3; --trait: #33373e; --lien: #8ab8f0; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 17px/1.65 system-ui, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 4rem 1.5rem; }
+h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 .75rem; letter-spacing: -.015em; text-wrap: balance; }
+h2 { font-size: 1.15rem; margin: 2.5rem 0 .5rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+.intro { font-size: 1.15rem; color: var(--doux); }
+a { color: var(--lien); text-underline-offset: .2em; }
+footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--trait); color: var(--doux); font-size: .92rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Règles de confidentialité</h1>
+<p class="intro">Kilbot est un assistant personnel. Son auteur en est le seul utilisateur, et les seules données traitées sont les siennes.</p>
+
+<h2>Données Google utilisées</h2>
+<ul>
+<li><strong>Gmail :</strong> lire les mails, les classer ou les mettre à la corbeille, préparer des brouillons et envoyer des mails. Kilbot ne supprime jamais un mail définitivement, et un envoi demande toujours l’accord de l’utilisateur.</li>
+<li><strong>Google Agenda :</strong> lire, créer, modifier et supprimer des événements.</li>
+</ul>
+<p>Ces données ne servent qu’à fournir ces fonctions.</p>
+
+<h2>Où elles sont gardées</h2>
+<p>Sur l’ordinateur personnel de l’utilisateur, accessible seulement par un réseau privé. Kilbot n’utilise aucune base de données en ligne.</p>
+
+<h2>Avec qui elles sont partagées</h2>
+<p>Elles ne sont ni vendues, ni utilisées pour de la publicité. Deux prestataires en reçoivent une partie, parce que Kilbot ne peut pas fonctionner sans eux :</p>
+<ul>
+<li><strong>OpenAI :</strong> le contenu utile des mails et des événements est envoyé à ses modèles d’IA, qui permettent de les comprendre et d’y répondre.</li>
+<li><strong>Google (Firebase) :</strong> transmet les notifications vers le téléphone de l’utilisateur. Elles peuvent contenir un court extrait.</li>
+</ul>
+
+<h2>Retirer l’accès</h2>
+<p>L’accès peut être coupé à tout moment depuis les <a href="https://myaccount.google.com/connections">connexions du compte Google</a>. Kilbot ne peut alors plus rien lire ni modifier. Les données gardées sur l’ordinateur peuvent être effacées par l’utilisateur.</p>
+
+<h2>Contact</h2>
+<p>Par le compte GitHub qui héberge cette page.</p>
+<footer><a href="index.html">Kilbot</a> · Mis à jour le 11 décembre 2026</footer>
+</main>
+</body>
+</html>
